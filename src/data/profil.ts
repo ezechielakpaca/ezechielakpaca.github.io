@@ -34,25 +34,11 @@ export const experiences = [
     tags: ['Java', 'Spring Boot', 'SQL', 'Figma'],
   },
   {
-    quand: '2024 – 2025',
-    ou: 'Oranex Tech · Bénin',
-    poste: 'Chef de produit digital',
-    points: ['Vision produit et coordination design, développement et stratégie.'],
-    tags: ['Produit', 'Agile'],
-  },
-  {
     quand: '2023 – 2024',
     ou: 'e-Gbavou · stage',
     poste: 'UX designer & développeur front-end',
     points: ['Interface en <strong>Vue.js / Nuxt.js</strong>, tests unitaires et intégration continue.'],
     tags: ['Vue.js', 'Nuxt.js', 'Tailwind', 'CI'],
-  },
-  {
-    quand: 'Emploi étudiant',
-    ou: 'La Maison de l’Aide à Domicile',
-    poste: 'Aide à domicile',
-    points: ['Accompagnement au quotidien : ponctualité, autonomie, fiabilité.'],
-    tags: [],
   },
 ];
 
@@ -81,7 +67,7 @@ export const certifications = [
   { titre: 'Graphic Designer', source: 'Adobe' },
 ];
 
-export const langues = ['Français C2', 'Anglais A2'];
+export const langues = ['Français C2', 'Anglais B1'];
 
 // Bandeau défilant sous le hero
 export const motsCles = ['Java', 'Spring Boot', 'API REST', 'Vue.js', 'React', 'SQL', 'UX / UI', 'Figma'];
@@ -91,7 +77,7 @@ export const chiffres = [
   { valeur: '1', unite: 'an', label: 'Java / Spring Boot en banque' },
   { valeur: '20', unite: '+', label: 'personnes dans l’équipe' },
   { valeur: '6', unite: 'mois', label: 'de stage front-end' },
-  { valeur: '3', unite: 'rôles', label: 'dev, UX et produit' },
+  { valeur: '2', unite: 'rôles', label: 'développeur et UX designer' },
 ];
 
 // Capsules de la section Compétences (icônes Devicon : https://devicon.dev)
