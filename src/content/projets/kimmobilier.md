@@ -17,7 +17,7 @@ slogan: Votre prochain chez-vous en un clic
 format: web
 categories: [UX Design, Application web]
 date: 2024-01-01
-periode: '2024'
+statut: 'Projet personnel'
 ordre: 5
 enAvant: false
 ---

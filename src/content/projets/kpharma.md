@@ -21,7 +21,7 @@ couverture:
   - ./images/pharma/ecran-5.png
 categories: [UX Design]
 date: 2023-01-01
-periode: '2023'
+statut: 'Projet personnel'
 ordre: 7
 enAvant: false
 ---

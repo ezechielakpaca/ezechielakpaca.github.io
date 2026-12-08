@@ -25,7 +25,6 @@ const { Content } = await render(projet);
   url: new URL(`/projets/${projet.id}/`, Astro.site).href,
   genre: p.categories,
   keywords: p.tags.join(', '),
-  dateCreated: p.periode ?? String(p.date.getFullYear()),
   inLanguage: 'fr-FR',
   creator: { '@id': new URL('/#personne', Astro.site).href },
 }]}>

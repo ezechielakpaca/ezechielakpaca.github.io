@@ -17,7 +17,7 @@ slogan: Le logement simplifié pour les locataires
 format: mobile
 categories: [UX Design]
 date: 2026-01-01
-periode: '2026'
+statut: 'Projet personnel'
 ordre: 1
 enAvant: true
 ---

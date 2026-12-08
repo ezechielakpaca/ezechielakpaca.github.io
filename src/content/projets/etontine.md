@@ -21,7 +21,7 @@ couverture:
   - ./images/etontine/ecran-5.png
 categories: [UX Design]
 date: 2025-01-01
-periode: '2025'
+statut: 'Projet personnel'
 ordre: 3
 enAvant: true
 ---

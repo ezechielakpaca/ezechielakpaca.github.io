@@ -22,7 +22,7 @@ couverture:
   - ./images/foodzia/ecran-3.png
 categories: [UX Design, Application mobile]
 date: 2026-01-01
-periode: '2026'
+statut: 'Projet personnel'
 ordre: 2
 enAvant: true
 ---

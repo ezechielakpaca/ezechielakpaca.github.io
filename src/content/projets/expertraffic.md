@@ -21,7 +21,7 @@ couverture:
   - ./images/expertraffic/ecran-4.png
 categories: [UX Design, Application mobile]
 date: 2024-01-01
-periode: '2024'
+statut: 'Projet personnel'
 ordre: 4
 enAvant: true
 ---

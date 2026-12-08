@@ -20,7 +20,7 @@ couverture:
   - ./images/rnfisc/ecran-3.png
 categories: [UX Design, Application web]
 date: 2024-01-01
-periode: '2024'
+statut: 'Projet personnel'
 ordre: 6
 enAvant: false
 ---
