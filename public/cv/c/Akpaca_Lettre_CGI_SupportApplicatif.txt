@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Consultant Support Applicatif. Prendre en charge les demandes des utilisateurs, poser un diagnostic fonctionnel et technique, veiller à la qualité des données et accompagner les équipes métier : ces missions croisent mon expérience de développeur et d'analyste fonctionnel chez BFT.
+
+Chez BFT, j'ai développé et testé des API REST en Java / Spring Boot, ce qui me permet de diagnostiquer un incident jusque dans les données et les appels de service (SQL, Postman). J'ai aussi réalisé la recette, qualifié et suivi les anomalies sous Jira, rédigé la documentation et formé les utilisateurs. Je découvre les outils PIM et DAM et je suis prêt à m'y former rapidement.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Je sais que votre offre vise un niveau Bac+5 : j'espère que mon expérience professionnelle vous permettra d'étudier ma candidature. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

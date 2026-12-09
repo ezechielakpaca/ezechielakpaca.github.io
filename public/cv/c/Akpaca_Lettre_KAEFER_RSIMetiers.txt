@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage d'Assistant RSI Métiers au sein de la Direction Marché Industrie. Recueillir les besoins des opérationnels, les formaliser pour l'équipe de développement, préparer et réaliser la recette, puis accompagner les utilisateurs : c'est exactement le rôle que j'ai tenu pendant un an chez BFT.
+
+Chez BFT, j'ai animé des ateliers avec le métier, analysé les pratiques existantes, rédigé le cahier des charges, les spécifications et les user stories, puis suivi l'avancement avec l'équipe de développement en Scrum sous Jira et Confluence. J'ai préparé les scénarios de test, réalisé la recette fonctionnelle, qualifié les anomalies avec les développeurs et formé les utilisateurs aux nouveaux outils. Développeur Java / Spring Boot de formation, je comprends les contraintes de l'équipe SI et je sais traduire un irritant terrain en besoin exploitable.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. J'espère que ce format pourra convenir au déploiement de SPIN, KAIR et KD+. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

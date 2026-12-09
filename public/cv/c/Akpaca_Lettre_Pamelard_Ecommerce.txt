@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour votre stage en développement e-commerce. Des sujets orientés front, du webdesign et des projets sur mesure en React Native et Symfony : c'est un terrain idéal pour allier mes deux compétences, le développement et la conception d'interfaces.
+
+Lors d'un stage de six mois chez e-Gbavou, j'ai conçu des maquettes puis développé les interfaces en Vue.js, Nuxt.js et Tailwind CSS, reliées à des API REST. Chez BFT, j'ai ensuite développé des API en Java / Spring Boot et conçu seul le parcours d'une application mobile sous Figma, des personas aux prototypes testés. Je pratique React et je suis motivé pour apprendre React Native et Symfony à vos côtés.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. J'espère que ce format pourra vous convenir. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com
