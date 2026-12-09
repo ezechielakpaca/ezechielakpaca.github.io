@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Développeur Java au sein de l'équipe qui développe les services autour du CRM d'AXA. Une stack Java / Spring Boot, des services d'intégration et une culture du clean code et des revues de code : c'est l'environnement dans lequel j'ai travaillé pendant un an chez BFT, une banque.
+
+Chez BFT, j'ai développé et maintenu de nombreuses API REST en Java / Spring Boot connectées à la plateforme de core banking, écrit des requêtes SQL sous PostgreSQL, puis testé et documenté ces services avec Postman et Swagger. Les revues de code, le Git flow et les cérémonies Scrum faisaient partie de notre quotidien, au sein d'une équipe de plus de vingt personnes. En L3 MIAGE, je pratique le TDD en Java, une approche que je souhaite approfondir avec une équipe qui l'applique au quotidien. Le secteur de l'assurance partage avec la banque l'exigence de fiabilité et de confidentialité des données que j'ai appris à respecter.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Je sais que votre offre prévoit un stage de six mois à partir de mars : j'espère que mon expérience en Java / Spring Boot vous permettra d'étudier un format plus court. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

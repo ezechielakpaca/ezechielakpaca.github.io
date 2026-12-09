@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage Catalog & Seller Integration. Accompagner l'intégration technique des vendeurs, tester les flux, documenter et former : ce rôle à la frontière du fonctionnel et de la technique correspond à mon expérience chez BFT, une banque.
+
+Chez BFT, j'ai développé et testé des API REST en Java / Spring Boot avec Postman et Swagger, rédigé la documentation, puis accompagné les utilisateurs par des formations et du support. J'ai l'habitude des formats d'échange de données et de l'analyse des anomalies, et je saurai monter rapidement en compétence sur Mirakl et Salesforce. Mon anglais est de niveau B1 et je le travaille activement pour échanger avec des vendeurs internationaux.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Je sais que votre offre prévoit six mois à partir de mars : j'espère que mon expérience vous permettra d'étudier un format plus court. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

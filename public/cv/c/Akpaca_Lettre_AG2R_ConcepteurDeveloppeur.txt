@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Concepteur Développeur. Votre annonce couvre tout le cycle, de la contribution aux spécifications jusqu'au code, aux tests et à la maintenance : c'est le cycle que j'ai pratiqué pendant un an chez BFT, une banque.
+
+Chez BFT, j'ai conçu et développé de nombreuses API REST en Java / Spring Boot pour la plateforme de core banking, écrit et optimisé des requêtes SQL sous PostgreSQL, puis testé et documenté ces services avec Postman et Swagger. J'ai assuré leur maintenance corrective et évolutive, en Scrum sous Jira et Confluence, avec revues de code et Git flow. J'ai ensuite rédigé des spécifications fonctionnelles et mené la recette, ce qui me permet d'aborder l'analyse technique et le prototypage avec le point de vue du métier. Le secteur de la protection sociale partage avec la banque l'exigence de fiabilité et de confidentialité des données, que j'ai appris à respecter.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, prolongeable jusqu'au 27 août 2027. Je serais heureux d'échanger avec vous sur vos projets et sur la manière dont je pourrais y contribuer. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

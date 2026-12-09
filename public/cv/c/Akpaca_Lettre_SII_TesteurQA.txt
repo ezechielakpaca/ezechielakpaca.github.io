@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Testeur. Concevoir les plans de test, exécuter les tests, suivre les anomalies dans Jira et tester des API avec Postman : ce sont des activités que j'ai pratiquées pendant un an chez BFT, une banque.
+
+Chez BFT, j'ai développé puis testé des API REST en Java / Spring Boot avec Postman et Swagger, préparé les cahiers de recette, réalisé la recette fonctionnelle et suivi les anomalies sous Jira, en Scrum. Ma double expérience de développeur et d'analyste fonctionnel m'aide à rédiger des cas de test pertinents et à dialoguer avec les développeurs pour qualifier les anomalies.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Je sais que votre offre vise un niveau Bac+5 : j'espère que mon expérience professionnelle vous permettra d'étudier ma candidature. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

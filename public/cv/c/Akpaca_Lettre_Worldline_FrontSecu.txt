@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Développeur Sécurité Front-end. Moderniser la stack front d'une application de test, créer des outils autour du SDK et les couvrir de tests : ce projet allie le développement front-end que j'ai pratiqué et la sécurité des paiements que j'ai côtoyée dans la banque.
+
+Lors d'un stage de six mois chez e-Gbavou, j'ai développé des interfaces en Vue.js, Nuxt.js et Tailwind CSS reliées à des API REST, écrit des tests unitaires et mis en place l'intégration continue. Chez BFT, une banque, j'ai ensuite développé pendant un an des API REST en Java / Spring Boot pour la plateforme de core banking, dans un environnement où la sécurité et la confidentialité des données sont essentielles. Je souhaite approfondir TypeScript et les tests end-to-end, au cœur de votre projet.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Votre offre indiquant une durée allant jusqu'à six mois, j'espère que ce format vous conviendra. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

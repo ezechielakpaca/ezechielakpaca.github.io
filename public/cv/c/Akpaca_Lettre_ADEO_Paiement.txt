@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Chargé de projet paiement. Les moyens de paiement, la sécurité des transactions et l'accompagnement des business units sont des sujets que j'ai abordés pendant un an chez BFT, une banque.
+
+Chez BFT, j'ai développé des API REST en Java / Spring Boot autour des flux financiers de la plateforme de core banking, puis j'ai animé des ateliers avec le métier, rédigé le cahier des charges et les spécifications, réalisé la recette et formé les utilisateurs. Cette double expérience technique et fonctionnelle me permet de dialoguer avec les prestataires comme avec les équipes métier, et d'analyser les données avec rigueur (SQL, Excel).
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Votre offre prévoit quatre à six mois : la période d'avril à fin août couvre près de cinq mois, et j'espère que ce format vous conviendra. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com

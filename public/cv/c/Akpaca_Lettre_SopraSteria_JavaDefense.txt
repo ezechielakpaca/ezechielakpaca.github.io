@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Développeur Java au sein de votre agence Défense & Sécurité. Recueillir le besoin auprès des utilisateurs, puis développer et faire évoluer des applications Java : c'est ce que j'ai fait pendant un an chez BFT, dans le secteur bancaire.
+
+Chez BFT, j'ai développé et maintenu de nombreuses API REST en Java / Spring Boot pour la plateforme de core banking, écrit des requêtes SQL sous PostgreSQL, puis testé et documenté ces services avec Postman et Swagger, en Scrum, avec revues de code et Git flow. J'ai aussi animé des ateliers avec le métier et mené la recette, ce qui m'a appris à partir du besoin réel des utilisateurs. Côté front-end, j'ai développé en Vue.js lors d'un stage de six mois et je suis prêt à monter rapidement en compétence sur Angular. Le contexte bancaire m'a habitué à la rigueur qu'imposent la confidentialité et la sécurité des données.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. Je sais que votre offre vise d'abord des stages de fin d'études : j'espère que mon année d'expérience professionnelle en Java vous permettra d'étudier un stage plus court. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com
