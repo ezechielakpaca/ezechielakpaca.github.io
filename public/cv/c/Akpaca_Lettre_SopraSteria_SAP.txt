@@ -1,0 +1,12 @@
+Madame, Monsieur,
+
+Étudiant en L3 MIAGE à l'Université de Lille, je vous adresse ma candidature pour le stage de Consultant SAP au sein du SAP Excellence Center. La MIAGE forme précisément au lien entre les processus de gestion et les systèmes d'information, et les ERP sont le prolongement naturel de ce que j'ai pratiqué pendant un an chez BFT, une banque.
+
+Chez BFT, j'ai écouté les utilisateurs clés en ateliers, analysé leurs processus, rédigé le cahier des charges et les spécifications, puis réalisé les tests et formé les utilisateurs, en Scrum sous Jira et Confluence. Ayant d'abord développé des API REST en Java / Spring Boot pour la plateforme de core banking, je sais distinguer ce qui relève du paramétrage d'une solution existante de ce qui demande un développement spécifique. Je découvre SAP et je suis prêt à m'y former rapidement grâce à l'accompagnement de vos consultants, côté fonctionnel comme côté ABAP.
+
+Ma licence MIAGE m'impose un stage de 12 semaines à partir du 19 avril 2027, que je peux prolonger jusqu'au 27 août 2027, soit près de 19 semaines. J'espère que ce format pourra s'intégrer à vos projets. Je serais heureux d'échanger avec vous sur la manière dont je pourrais contribuer à vos projets. Mes réalisations sont présentées sur ezechielakpaca.github.io.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+Marie-Ezéchiel Akpaca
+06 22 64 34 29 – ezechielakpaca@gmail.com
