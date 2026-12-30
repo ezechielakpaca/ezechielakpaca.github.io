@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import photo from '../assets/photo-profil.jpg';
 import {
-  profil, stage, experiences, competences, formation, certifications, langues, motsCles, chiffres, technos,
+  profil, alternance, experiences, competences, formation, certifications, langues, motsCles, chiffres, technos,
 } from '../data/profil';
 
 const projets = (await getCollection('projets', ({ data }) => !data.brouillon))
@@ -33,14 +33,14 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
         <p class="hello glass rise" style="--d:.05s"><span class="wave" aria-hidden="true">👋</span> Bonjour !</p>
         <h1 class="rise" style="--d:.15s">Je suis Marie&#8209;Ezéchiel <span class="accent">Akpaca</span></h1>
         <p class="role rise" style="--d:.28s">Développeur <span class="typed" id="typed">Java / Spring Boot</span></p>
-        <p class="intro rise" style="--d:.4s">Étudiant en L3 MIAGE à Lille. Je cherche un stage de 12 semaines dès le 19 avril 2027.</p>
+        <p class="intro rise" style="--d:.4s">Étudiant en L3 MIAGE à Lille. Je cherche une alternance dès septembre 2027.</p>
         <div class="hero-cta rise" style="--d:.52s">
           <a class="btn btn-fill" href="/contact/">Me contacter <span class="arr">↗</span></a>
-          <a class="btn btn-line" href="/cv/CV_Marie-Ezechiel_Akpaca.pdf" download>Télécharger mon CV <svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16h12" /></svg></a>
+          <a class="btn btn-line" href="/cv/Akpaca_MarieEzechiel_CV_Alternance_Dev_Java.pdf" download>Télécharger mon CV <svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16h12" /></svg></a>
           <a class="badge-rot" href="#a-propos" aria-label="Défiler vers la présentation">
             <svg class="ring" viewBox="0 0 112 112" aria-hidden="true">
               <defs><path id="circ" d="M56,56 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
-              <text><textPath href="#circ">Stage · avril 2027 · Lille ·</textPath></text>
+              <text><textPath href="#circ">Alternance · sept. 2027 ·</textPath></text>
             </svg>
             <span class="core glass"><svg viewBox="0 0 20 20"><path d="M10 3v14M4 11l6 6 6-6" /></svg></span>
           </a>
@@ -51,7 +51,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
         <div class="orbit" aria-hidden="true"></div>
         <div class="disc"><Image src={photo} alt={`Portrait de ${profil.nom}`} width={460} loading="eager" /></div>
         <div class="chip c1 glass"><i aria-hidden="true" class="devicon-java-plain"></i><div>Java / Spring Boot<small>1 an en banque</small></div></div>
-        <div class="chip c2 glass"><span class="cal" aria-hidden="true"><b>avr.</b><i>19</i></span><div>Début du stage<small>12 semaines · Lille</small></div></div>
+        <div class="chip c2 glass"><span class="cal" aria-hidden="true"><b>2027</b><i>09</i></span><div>Début d’alternance<small>Septembre 2027 · Lille</small></div></div>
         <span class="hand-note" aria-hidden="true">c’est moi&nbsp;!
           <svg viewBox="0 0 90 60"><path d="M6 8 C 30 6, 58 18, 70 44" /><path d="M58 40 L 71 46 L 74 32" /></svg>
         </span>
@@ -96,16 +96,16 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   </section>
 
   <!-- ============ STAGE ============ -->
-  <section class="section tight" id="stage">
+  <section class="section tight" id="alternance">
     <div class="wrap">
       <div class="stage-card reveal">
         <div>
-          <p class="eyebrow">Stage recherché</p>
-          <h2>12 semaines dès le 19 avril 2027.</h2>
-          <ul class="missions">{stage.missions.map((m) => <li>{m}</li>)}</ul>
+          <p class="eyebrow">Alternance recherchée</p>
+          <h2>En alternance dès septembre 2027.</h2>
+          <ul class="missions">{alternance.missions.map((m) => <li>{m}</li>)}</ul>
         </div>
         <dl class="fiche">
-          {stage.fiche.map((f) => (
+          {alternance.fiche.map((f) => (
             <div><dt>{f.cle}</dt><dd>{f.valeur}{f.note && <small>{f.note}</small>}</dd></div>
           ))}
         </dl>

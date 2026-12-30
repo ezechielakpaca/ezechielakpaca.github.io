@@ -1,18 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
-import { profil, stage } from '../data/profil';
+import { profil, alternance } from '../data/profil';
 
 // Messages are delivered by FormSubmit (https://formsubmit.co) to the address below.
 // The very first message triggers an activation e-mail that must be confirmed once.
 const endpoint = `https://formsubmit.co/ajax/${profil.email}`;
 ---
-<Base active="contact" title="Contact — stage en informatique dès avril 2027" description="Contacter Marie-Ezéchiel Akpaca, étudiant en L3 MIAGE à Lille, pour un stage de 12 semaines en développement Java, full-stack ou UX design à partir du 19 avril 2027.">
+<Base active="contact" title="Contact — alternance en informatique dès septembre 2027" description="Contacter Marie-Ezéchiel Akpaca, étudiant en L3 MIAGE à Lille, pour une alternance en développement Java, full-stack ou UX design à partir de septembre 2027.">
   <section class="page-head">
     <div class="blob a" aria-hidden="true"></div>
     <div class="blob b" aria-hidden="true"></div>
     <div class="wrap">
       <span class="crumbs glass rise"><a href="/">Accueil</a> / Contact</span>
-      <h1 class="rise" style="--d:.1s">Parlons de votre <span class="accent">stage</span>.</h1>
+      <h1 class="rise" style="--d:.1s">Parlons de votre <span class="accent">alternance</span>.</h1>
       <p class="intro rise" style="--d:.2s">Une offre, une question ou un échange : écrivez-moi, je vous réponds rapidement.</p>
     </div>
   </section>
@@ -37,7 +37,7 @@ const endpoint = `https://formsubmit.co/ajax/${profil.email}`;
         <fieldset class="field">
           <legend>Objet *</legend>
           <div class="chips">
-            <label class="chip-radio"><input type="radio" name="objet" value="Proposition de stage" checked /><span>Proposition de stage</span></label>
+            <label class="chip-radio"><input type="radio" name="objet" value="Proposition d’alternance" checked /><span>Proposition d’alternance</span></label>
             <label class="chip-radio"><input type="radio" name="objet" value="Entretien" /><span>Entretien</span></label>
             <label class="chip-radio"><input type="radio" name="objet" value="Question" /><span>Question</span></label>
             <label class="chip-radio"><input type="radio" name="objet" value="Autre" /><span>Autre</span></label>
@@ -65,7 +65,7 @@ const endpoint = `https://formsubmit.co/ajax/${profil.email}`;
             <span class="mail-addr" id="mail-side">{profil.email}</span>
             <button class="copy" id="copy-side" type="button">Copier</button>
           </div>
-          <a class="btn btn-fill cv-btn" href="/cv/CV_Marie-Ezechiel_Akpaca.pdf" download>Télécharger mon CV <svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16h12" /></svg></a>
+          <a class="btn btn-fill cv-btn" href="/cv/Akpaca_MarieEzechiel_CV_Alternance_Dev_Java.pdf" download>Télécharger mon CV <svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16h12" /></svg></a>
           <p class="eyebrow" style="margin-top:24px">Réseaux</p>
           <div class="socials" style="margin-top:12px">
             <a href={profil.liens.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i></a>
@@ -76,7 +76,7 @@ const endpoint = `https://formsubmit.co/ajax/${profil.email}`;
         <div class="stage-mini reveal" style="--d:.16s">
           <p class="eyebrow">Disponibilité</p>
           <dl>
-            {stage.fiche.map((f) => (
+            {alternance.fiche.map((f) => (
               <div><dt>{f.cle}</dt><dd>{f.valeur}{f.note && <small>{f.note}</small>}</dd></div>
             ))}
           </dl>

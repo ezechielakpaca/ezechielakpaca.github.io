@@ -1,5 +1,5 @@
 // Toutes les informations du profil. Modifie ce fichier pour mettre à jour
-// le stage recherché, les expériences, les compétences ou les liens.
+// l’alternance recherchée, les expériences, les compétences ou les liens.
 
 export const profil = {
   nom: 'Marie-Ezéchiel Akpaca',
@@ -12,13 +12,13 @@ export const profil = {
   },
 };
 
-export const stage = {
+export const alternance = {
   missions: ['Java / Spring Boot', 'Full-stack', 'Analyse fonctionnelle', 'Front-end & UX'],
   fiche: [
-    { cle: 'Début', valeur: '19 avril 2027' },
-    { cle: 'Durée', valeur: '12 semaines', note: 'prolongeable jusqu’au 27 août' },
-    { cle: 'Lieu', valeur: 'Lille et métropole', note: 'télétravail jusqu’à 50 %' },
-    { cle: 'Cadre', valeur: 'L3 MIAGE', note: 'Université de Lille' },
+    { cle: 'Début', valeur: 'Septembre 2027' },
+    { cle: 'Contrat', valeur: 'Alternance', note: 'apprentissage ou professionnalisation' },
+    { cle: 'Lieu', valeur: 'Lille et métropole', note: 'télétravail partiel possible' },
+    { cle: 'Cadre', valeur: 'Master MIAGE visé', note: 'L3 MIAGE en cours, Université de Lille' },
   ],
 };
 
@@ -64,7 +64,6 @@ export const certifications = [
   { titre: 'UX Design', source: 'Google' },
   { titre: 'Project Management', source: 'Google' },
   { titre: 'Software Engineering', source: 'IBM · en cours' },
-  { titre: 'Graphic Designer', source: 'Adobe' },
 ];
 
 export const langues = ['Français C2', 'Anglais B1'];

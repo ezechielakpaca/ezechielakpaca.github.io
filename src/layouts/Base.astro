@@ -17,7 +17,7 @@ interface Props {
 
 const {
   title,
-  description = 'Marie-Ezéchiel Akpaca, étudiant en L3 MIAGE à Lille, cherche un stage en informatique dès avril 2027 : développeur Java / Spring Boot, full-stack et UX designer.',
+  description = 'Marie-Ezéchiel Akpaca, étudiant en L3 MIAGE à Lille, cherche une alternance en informatique dès septembre 2027 : développeur Java / Spring Boot, full-stack et UX designer.',
   active,
   type = 'website',
   jsonld = [],
@@ -28,7 +28,7 @@ const {
 const site = Astro.site!;
 const pageTitle = title
   ? `${title} · ${profil.nom}`
-  : `${profil.nom} — Développeur Java / full-stack & UX designer, en recherche de stage à Lille`;
+  : `${profil.nom} — Développeur Java / full-stack & UX designer, en recherche d’alternance à Lille`;
 const canonical = new URL(Astro.url.pathname, site);
 const ogImage = new URL(ogImagePath, site);
 const annee = new Date().getFullYear();
@@ -43,8 +43,8 @@ const personne = {
   url: site.href,
   image: new URL('/photo-profil.jpg', site).href,
   email: `mailto:${profil.email}`,
-  jobTitle: 'Développeur Java / full-stack et UX designer, en recherche de stage',
-  description: 'Étudiant en L3 MIAGE à l’Université de Lille, à la recherche d’un stage de 12 semaines à partir du 19 avril 2027 en développement Java / Spring Boot, full-stack ou UX design.',
+  jobTitle: 'Développeur Java / full-stack et UX designer, en recherche d’alternance',
+  description: 'Étudiant en L3 MIAGE à l’Université de Lille, à la recherche d’une alternance à partir de septembre 2027 en développement Java / Spring Boot, full-stack ou UX design.',
   address: { '@type': 'PostalAddress', addressLocality: 'Lille', addressRegion: 'Hauts-de-France', addressCountry: 'FR' },
   affiliation: { '@type': 'CollegeOrUniversity', name: 'Université de Lille' },
   alumniOf: [
@@ -77,7 +77,7 @@ const schemas = [personne, ...jsonld];
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={ogImageAlt ?? `${profil.nom}, développeur Java / full-stack et UX designer en recherche de stage`} />
+    <meta property="og:image:alt" content={ogImageAlt ?? `${profil.nom}, développeur Java / full-stack et UX designer en recherche d’alternance`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
@@ -134,9 +134,9 @@ const schemas = [personne, ...jsonld];
         <div class="call-row">
           {[0, 1].map(() => (
             <span class="it">
-              <span class="big">Stage avril 2027</span><span class="sep" aria-hidden="true"></span>
+              <span class="big">Alternance sept. 2027</span><span class="sep" aria-hidden="true"></span>
               <span class="big ghost">Travaillons ensemble</span><span class="sep" aria-hidden="true"></span>
-              <span class="big">Stage avril 2027</span><span class="sep" aria-hidden="true"></span>
+              <span class="big">Alternance sept. 2027</span><span class="sep" aria-hidden="true"></span>
               <span class="big ghost">Travaillons ensemble</span><span class="sep" aria-hidden="true"></span>
             </span>
           ))}
@@ -177,7 +177,7 @@ const schemas = [personne, ...jsonld];
               <li><a href="/projets/">Projets</a></li>
               <li><a href="/blog/">Blog</a></li>
               <li><a href="/contact/">Contact</a></li>
-              <li><a href="/cv/CV_Marie-Ezechiel_Akpaca.pdf" download>CV (PDF)</a></li>
+              <li><a href="/cv/Akpaca_MarieEzechiel_CV_Alternance_Dev_Java.pdf" download>CV (PDF)</a></li>
             </ul>
           </div>
           <div>

@@ -41,4 +41,4 @@ Un prototype interactif coûte moins cher qu'un endpoint réécrit. Tester un pa
 
 Le développement m'a appris la rigueur, et l'UX m'a appris à partir de l'utilisateur. Les deux se complètent : comprendre le besoin, dessiner le parcours, puis construire un produit qui fonctionne vraiment.
 
-C'est cette double approche que je souhaite mettre au service d'une équipe pendant mon stage de L3 MIAGE, à partir d'avril 2027.
+C'est cette double approche que je souhaite mettre au service d'une équipe en alternance, à partir de septembre 2027.
