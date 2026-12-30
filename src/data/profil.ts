@@ -34,7 +34,7 @@ export const experiences = [
     tags: ['Java', 'Spring Boot', 'SQL', 'Figma'],
   },
   {
-    quand: '2023 – 2024',
+    quand: '2023',
     ou: 'e-Gbavou · stage',
     poste: 'UX designer & développeur front-end',
     points: ['Interface en <strong>Vue.js / Nuxt.js</strong>, tests unitaires et intégration continue.'],
